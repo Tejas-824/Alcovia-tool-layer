@@ -142,7 +142,10 @@ function addFeedback({ student_id, text }) {
   return feedback;
 }
 
-function addReschedule(entry) {
+// Move a session to a new time and remember it for the monthly limit
+function moveSession(session, newDate, entry) {
+  session.startDate = newDate;
+  session.start = toIST(newDate);
   state.reschedules.push(entry);
 }
 
