@@ -172,5 +172,5 @@ module.exports = {
   getReschedules,
   addTask,
   addFeedback,
-  addReschedule,
+  moveSession,
 };
